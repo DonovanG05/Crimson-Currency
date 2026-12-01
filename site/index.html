@@ -312,7 +312,7 @@ if(window.CRIMSON_LOCATIONS){ initLocations(window.CRIMSON_LOCATIONS); }
 else { fetch("locations.json").then(r=>r.json()).then(initLocations); }
 function applyBaseLimits(which){
   if(!PIN_BOUNDS || !FIT_BOUNDS) return;
-  if(which==="blender"){ map.setMaxBounds(IMG_BOUNDS); map.setMaxZoom(15); map.setMinZoom(0); map.setMinZoom(map.getBoundsZoom(IMG_BOUNDS, true)); }
+  if(which==="blender"){ map.setMaxBounds(IMG_BOUNDS); map.setMaxZoom(18); map.setMinZoom(0); map.setMinZoom(map.getBoundsZoom(IMG_BOUNDS, true)); }
   else { map.setMaxBounds(PIN_BOUNDS); map.setMaxZoom(18); map.setMinZoom(0); ONLINE_HOME_ZOOM = map.getBoundsZoom(FIT_BOUNDS) + 1; map.setMinZoom(ONLINE_HOME_ZOOM); }
 }
 function fitOnline(){ if(ONLINE_HOME_ZOOM==null) applyBaseLimits("online"); map.setView(FIT_BOUNDS.getCenter(), ONLINE_HOME_ZOOM); }
