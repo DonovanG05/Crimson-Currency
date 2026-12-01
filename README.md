@@ -4,7 +4,7 @@ Interactive map of off-campus locations in Tuscaloosa / Northport, Alabama where
 University of Alabama students can spend **Bama Cash** and **Dining Dollars**.
 
 - 64 pins / 58 businesses, one pin per street address
-- Filter by payment type (Bama Cash only / Both), location type, and availability
+- Filter by payment type (Bama Cash only / Both), establishment type, and availability
   ("Currently unavailable" places can be toggled off)
 - Click a pin for the business logo, address, phone,
   and a menu / website link
