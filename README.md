@@ -6,7 +6,7 @@ University of Alabama students can spend **Bama Cash** and **Dining Dollars**.
 - 64 pins / 58 businesses, one pin per street address
 - Filter by payment type (Bama Cash only / Both), location type, and availability
   ("Currently unavailable" places can be toggled off)
-- Click a pin for the business logo, address, phone, hours (where verified),
+- Click a pin for the business logo, address, phone,
   and a menu / website link
 - Map is locked to the Tuscaloosa / Northport area
 

@@ -145,7 +145,7 @@
 </div>
 
 <footer>
-  Data: University of Alabama Action Card “Bama Cash Locations” and Bama Dining “Dining Dollars” pages, retrieved November 2, 2026. Off-campus locations only — on-campus Bama Dining, vending, laundry and similar are not included in this mockup. Yogurt Mountain is intentionally omitted in this version. Hours are shown only where verified against a current Places listing on November 2, 2026; everywhere else, check the menu / website link or call ahead — no hours have been guessed. Map is locked to the Tuscaloosa / Northport area. The Ask AI search uses Google Gemini 2.5 Flash through this site’s server — the API key is never part of this site’s code. Map data © OpenStreetMap contributors.
+  Data: University of Alabama Action Card “Bama Cash Locations” and Bama Dining “Dining Dollars” pages, retrieved November 2, 2026. Off-campus locations only — on-campus Bama Dining, vending, laundry and similar are not included in this mockup. Yogurt Mountain is intentionally omitted in this version. Hours are not shown in this version — check the menu / website link or call ahead. Map is locked to the Tuscaloosa / Northport area. The Ask AI search uses Google Gemini 2.5 Flash through this site’s server — the API key is never part of this site’s code. Map data © OpenStreetMap contributors.
 </footer>
 
 <button id="sideShow" style="display:none" title="Show the list panel">&raquo;</button>
@@ -226,15 +226,11 @@ function directionsURL(p){
 }
 function showDetail(p){
   const d=document.getElementById("detail");
-  const hours = p.hoursVerified
-    ? `<div class="row"><b>Hours (verified Nov 2, 2026):</b><br>${p.hours.replace(/\n/g,"<br>")}</div>`
-    : `<div class="row"><b>Hours:</b> not yet verified in this mockup — check the menu / website link or call ahead.</div>`;
   d.innerHTML = `<button id="closeDetail" aria-label="Close">×</button>
     <div class="hero">${p.localImage?`<img src="${p.localImage}" alt="${p.name} logo">`:""}
       <div><h3>${p.name}</h3><div class="tags">${tagsHTML(p)}</div></div></div>
     <div class="row"><b>Address:</b> ${p.address}, ${cityOf(p)}, AL</div>
     ${p.phone?`<div class="row"><b>Phone:</b> <a href="tel:+1${p.phone.replace(/\D/g,"")}">${p.phone}</a></div>`:""}
-    ${hours}
     ${p.note?`<div class="note">${p.note}</div>`:""}
     <div class="btns">
       <a class="btn primary" href="${p.website}" target="_blank" rel="noopener">${p.linkLabel}</a>
@@ -359,7 +355,7 @@ function addMsg(text, cls){
   document.getElementById("aiChat").appendChild(d); panel.scrollTop=panel.scrollHeight; return d;
 }
 function locationsContext(){
-  return LOCATIONS.map(p=>({id:p.id, name:p.name, category:CATEGORY_LABEL[p.category]||p.category, area:p.area||undefined, address:p.address, city:cityOf(p), diningDollars:p.acceptsDiningDollars, bamaCash:p.acceptsBamaCash, unavailable:p.unavailable||undefined, hours:p.hoursVerified?p.hours:undefined, note:p.note||undefined}));
+  return LOCATIONS.map(p=>({id:p.id, name:p.name, category:CATEGORY_LABEL[p.category]||p.category, area:p.area||undefined, address:p.address, city:cityOf(p), diningDollars:p.acceptsDiningDollars, bamaCash:p.acceptsBamaCash, unavailable:p.unavailable||undefined, note:p.note||undefined}));
 }
 function applyAiResults(ids){
   const valid=new Set(LOCATIONS.map(p=>p.id));
