@@ -24,7 +24,6 @@
   .seg button{flex:1;padding:9px 2px;font-size:11.5px;background:#fff;border:0;border-right:1px solid var(--line);cursor:pointer;line-height:1.25}
   .seg button:last-child{border-right:0}
   .seg button.active{background:var(--crimson);color:#fff;font-weight:600}
-  .seg-note{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.4}
   .chips{display:flex;flex-wrap:wrap;gap:6px}
   .chip{padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:12.5px;cursor:pointer}
   .chip.active{background:var(--slate);color:#fff;border-color:var(--slate);font-weight:600}
@@ -118,7 +117,6 @@
       <button data-pay="bamaOnly">Bama Cash only</button>
     </div>
 
-    <div class="seg-note">Every place that takes Dining Dollars also takes Bama Cash &mdash; so the two groups are &ldquo;Dining Dollars + Bama Cash&rdquo; and &ldquo;Bama Cash only.&rdquo;</div>
 
     <h2 class="sec">Establishment type</h2>
     <div class="chips" id="catChips"></div>
@@ -128,7 +126,6 @@
       <span>Hide places currently unavailable</span>
       <label class="switch"><input type="checkbox" id="hideUnavail"><span class="track"></span></label>
     </div>
-    <div class="seg-note">Unavailable places stay on the map in gray with a “Currently unavailable” tag, exactly as UA currently lists them — turn this on to filter them out.</div>
 
     <div id="count"></div>
     <div id="list"></div>
