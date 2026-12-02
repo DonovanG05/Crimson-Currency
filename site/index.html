@@ -69,6 +69,7 @@
   .airow button{white-space:nowrap}
   #aiChat{margin-top:10px;display:flex;flex-direction:column;gap:8px}
   #aiChat:empty{margin-top:0}
+  #aiNotice{margin-top:8px;font-size:11.5px;line-height:1.45;color:var(--muted);background:#f6f7f9;border:1px solid var(--line);border-radius:10px;padding:7px 9px}
   .msg{font-size:13.5px;line-height:1.45;padding:9px 11px;border-radius:12px;white-space:pre-wrap;word-break:break-word}
   .msg.user{background:#e0e7ee;color:var(--slate);align-self:flex-end;max-width:92%}
   .msg.ai{background:#fdf2f4;border:1px solid #f3d3da;align-self:flex-start;max-width:96%}
@@ -145,13 +146,14 @@
 </div>
 
 <footer>
-  Data: University of Alabama Action Card “Bama Cash Locations” and Bama Dining “Dining Dollars” pages, retrieved November 2, 2026. Off-campus locations only — on-campus Bama Dining, vending, laundry and similar are not included in this mockup. Yogurt Mountain is intentionally omitted in this version. Hours are not shown in this version — check the menu / website link or call ahead. Map is locked to the Tuscaloosa / Northport area. The Ask AI search uses Google Gemini 2.5 Flash through this site’s server — the API key is never part of this site’s code. Map data © OpenStreetMap contributors.
+  Data: University of Alabama Action Card “Bama Cash Locations” and Bama Dining “Dining Dollars” pages, retrieved November 2, 2026. Off-campus locations only — on-campus Bama Dining, vending, laundry and similar are not included in this mockup. Yogurt Mountain is intentionally omitted in this version. Hours are not shown in this version — check the menu / website link or call ahead. Map is locked to the Tuscaloosa / Northport area. The Ask AI search uses Google Gemini 2.5 Flash through this site’s server — the API key is never part of this site’s code. Crimson Currency is a student project and is not affiliated with the University of Alabama — the university’s published list is the official source. Location data last updated November 2, 2026. <a href="https://github.com/DonovanG05/Crimson-Currency/issues" target="_blank" rel="noopener">Report a wrong location or answer</a>. Map data © OpenStreetMap contributors.
 </footer>
 
 <button id="sideShow" style="display:none" title="Show the list panel">&raquo;</button>
 <div id="aiDock">
   <div id="aiPanel" style="display:none">
     <div id="aiPanelHead"><span>Ask AI &mdash; advanced search</span><button id="aiMin" title="Minimize">&ndash;</button></div>
+    <div id="aiNotice">Answers come from this site&rsquo;s location data &mdash; please confirm payment acceptance on the university&rsquo;s official list before you travel. Questions are processed by Google Gemini, an external AI service, so please don&rsquo;t include personal information.</div>
     <div id="aiChat"></div>
     <button id="aiClear" class="btn ghost" style="display:none">Clear AI results</button>
   </div>
